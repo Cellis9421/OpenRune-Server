@@ -504,6 +504,7 @@
         "Wilderness Agility Course",
         "Colossal Wyrm Agility Course",
         "Werewolf Agility Course",
+        "Prison of Ræun",
         "Prifddinas Agility Course",
         "Rooftop Agility courses",
         "Other courses",
@@ -1728,5 +1729,5 @@
       "Volcanic Mine"
     ]
   },
-  "fetched": "2026-11-23"
+  "fetched": "2026-11-30"
 }

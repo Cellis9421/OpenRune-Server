@@ -101,7 +101,7 @@ Pulled from wiki section headings. A lot of this has no cache symbol to match ag
 here so it at least shows up. Nothing is ticked until someone claims it.
 
 <details>
-<summary>🔴 <b>Agility</b> — 30 sub-features</summary>
+<summary>🔴 <b>Agility</b> — 31 sub-features</summary>
 
 - [ ] Run energy
 - [ ] Agility training areas
@@ -116,6 +116,7 @@ here so it at least shows up. Nothing is ticked until someone claims it.
 - [ ] Wilderness Agility Course
 - [ ] Colossal Wyrm Agility Course
 - [ ] Werewolf Agility Course
+- [ ] Prison of Ræun
 - [ ] Prifddinas Agility Course
 - [ ] Rooftop Agility courses
 - [ ] Other courses
